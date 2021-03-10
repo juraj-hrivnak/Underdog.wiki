@@ -1,9 +1,11 @@
 ### Characteristics of a mineral
-- **It must occur naturally.**
-**It must be inorganic**
-**It must be a solid**
-**It must possess an orderly internal structure, that is, its atoms must be arranged in a definite pattern.**
-**It must have a definite chemical composition that may vary within specified limits.**
+```diff
++ It must occur naturally.
++ It must be inorganic
++ It must be a solid
++ It must possess an orderly internal structure, that is, its atoms must be arranged in a definite pattern.
++ It must have a definite chemical composition that may vary within specified limits.
+```
 
 - Ores are those minerals from which metal are extracted conveniently and profitably.
 
