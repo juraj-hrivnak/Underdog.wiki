@@ -12,6 +12,22 @@
 ## Types of Ores
 There are mainly four types of ores such as Oxides; Carbonate Ores; Sulphide; Halides Ores.
 
+| Types of Ores     	| Element         	| Name of Ores               	|
+|-------------------	|-----------------	|----------------------------	|
+|  <br>Oxides           |  <br>Aluminium  	|  <br>Bauxite (Al2O3.2H2O)  	|
+|                   	|  <br>Copper     	|  <br>Cuprites (Cu2O)       	|
+|                   	|  <br>Iron       	|  <br>Hematite (Fe2O3)      	|
+|                   	|  <br>Tin        	|  <br>Casseterite (SnO2)    	|
+|  <br>Carbonate Ores   |  <br>Calcium    	|  <br>Limestone (CACO3)     	|
+|                   	|  <br>Zinc       	|  <br>Calamine (ZnCO3)      	|
+|                   	|  <br>Iron       	|  <br>Siderite (FeCO3)      	|
+|  <br>Sulphide     	|  <br>Zinc       	|  <br>Zinc blende (ZnS)     	|
+|                   	|  <br>Copper     	|  <br>Copper glance (Cu2S)  	|
+|                   	|  <br>Lead       	|  <br>Galena (PbS)          	|
+|                   	|  <br>Mercury    	|  <br>Cinnabar (HgS)        	|
+|  <br>Halide Ores  	|  <br>Sodium     	|  <br>Rock Salt (NaCl)      	|
+|                   	|  <br>Fluoride   	|  <br>Fluorspar (CaF2)      	|
+|                   	|  <br>Silver     	|  <br>Horn silver (AgCl)    	|
 
 **Ores and Methods of Extraction of some Common Metals**
 | **Metals** | **Occurrence** | **Extraction method** |
