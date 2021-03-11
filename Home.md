@@ -1,3 +1,3 @@
 # Welcome to the Underdog wiki!
 
-![](https://raw.githubusercontent.com/juraj-hrivnak/Underdog/gh-pages/Underdog_Progression-v1.0.png)
+![](https://embed.creately.com/8FzthEuGsW3?token=hAJaaOMR47chpNM0&type=svg)
