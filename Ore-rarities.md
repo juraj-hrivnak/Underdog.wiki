@@ -13,9 +13,9 @@ The variation is represented by: `▁▂▃▅▆▇`
 ▂ **170** `Assorted Quartz` (Quartz / Certus Quartz) \
 ▂ **170** `Bauxite` (Aluminum) \
 ▃ **180** `Galena` (Lead / Silver) \
-▃ **180** `Autunite` (Uranium) \
 ▃ **180** `Cassiterite` (Tin) \
 ▃ **180** `Teallite` (Tin) \
+▃ **180** `Autunite` (Uranium) \
 ▅ **190** `Hematite` (Iron) \
 ▅ **190** `Limonite` (Iron) \
 ▇ **200** `Lapis` \
