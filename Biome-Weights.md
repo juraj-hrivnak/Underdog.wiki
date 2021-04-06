@@ -3,8 +3,7 @@
 `Weight = 145` **Warm biomes** \
 `Weight = 71` **Desert biomes**
 
-![](https://i.imgur.com/pxf0gIF.png)
-
+<img align="center" src="https://i.imgur.com/pxf0gIF.png">
 
 
 
