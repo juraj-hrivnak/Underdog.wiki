@@ -1,9 +1,7 @@
 # About Underdog
 The goal of Underdog modpack is to make things more believable. The overhauled terrain generation creates a beautiful, varied background as a canvas to start your builds.
-
-![](https://img.shields.io/discord/796443640381702145?label=discord&style=flat-square)
-
-
+**Links:** [Curseforge](https://www.curseforge.com/minecraft/modpacks/underdog),
+[Discord](https://discord.com/invite/NXNXmdBUk5)
 
 <!-- **Implemented**
 ```diff
