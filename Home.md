@@ -1,5 +1,13 @@
-## Current Underdog's main features:
-**Implemented =**
+# About Underdog
+The goal of Underdog modpack is to make things more believable. The overhauled terrain generation also creates a beautiful, varied background as a canvas to start your builds.
+
+![](https://img.shields.io/discord/796443640381702145?label=discord&style=flat-square)
+![](https://img.shields.io/github/issues-raw/juraj-hrivnak/Underdog?color=orange&logo=github&style=flat-square)
+![](https://cf.way2muchnoise.eu/399664.svg?badge_style=flat)
+
+
+
+<!-- **Implemented**
 ```diff
 - Custom ore generation
 - Gravity
@@ -18,4 +26,4 @@
 ```
 
 ## Progression:
-![](https://embed.creately.com/8FzthEuGsW3?token=hAJaaOMR47chpNM0&type=svg)
+![](https://embed.creately.com/8FzthEuGsW3?token=hAJaaOMR47chpNM0&type=svg) -->
