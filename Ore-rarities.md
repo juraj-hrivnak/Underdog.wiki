@@ -7,7 +7,7 @@ And their rarities heavy depend on these groups.
 The variation is represented by: `▁▂▃▅▆▇`
 ***
 # Basic:
-▂ **190** `Coal` \
+▂ **170** `Coal` \
 ▂ **170** `Assorted Quartz` (Quartz / Certus Quartz) \
 ▂ **170** `Bauxite` (Aluminum) \
 ▃ **180** `Galena` (Lead / Silver) \
