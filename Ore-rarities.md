@@ -2,7 +2,7 @@ The first thing you might know is that all ores are sorted into two main groups:
 And their rarities heavy depend on these groups.
 
 `basic` = 160 - 200 \
-`rare` = 210- 240
+`rare` = 200- 230
 - This means that it is a 1/N chance that chunk will spawn an ore vein. \
 The variation is represented by: `▁▂▃▅▆▇`
 ***
@@ -26,6 +26,6 @@ The variation is represented by: `▁▂▃▅▆▇`
 ▃ **220** `Kimberlite` (Diamonds) \
 ▃ **220** `Beryl` (Emeralds) \
 ▅ **230** `Sphalerite` (Zinc) \
-▇ **240** `Platinum` \
-▇ **240** `Osmium` (Generated in the same vein as Platinum)
+▇ **230** `Platinum` \
+▇ **230** `Osmium` (Generated in the same vein as Platinum)
 ***
