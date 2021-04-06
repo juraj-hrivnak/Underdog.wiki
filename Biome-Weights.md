@@ -3,7 +3,9 @@
 `Weight = 145` **Warm biomes** \
 `Weight = 71` **Desert biomes**
 
-<img align="center" src="https://i.imgur.com/pxf0gIF.png">
+<p align="center">
+  <img width="460" height="300" src="https://i.imgur.com/pxf0gIF.png">
+</p>
 
 
 
