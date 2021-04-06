@@ -1,4 +1,4 @@
 ## **List of content:**
-[Home](https://github.com/juraj-hrivnak/Underdog/wiki) \
-| **Ores & minerals:** \
-| [Ore rarities](https://github.com/juraj-hrivnak/Underdog/wiki/Ore-rarities)
+[Home](https://github.com/juraj-hrivnak/Underdog/wiki)
+- **Ores & minerals:** \
+[Ore rarities](https://github.com/juraj-hrivnak/Underdog/wiki/Ore-rarities)
