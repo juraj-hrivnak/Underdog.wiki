@@ -1,1 +1,19 @@
-Coal
+**Coal**
+**Cinnabar**
+**Gold**
+**Lapis**
+**Assorted Quartz**
+**Kimberlite**
+**Beryl**
+**Hematite**
+**Limonite**
+**Malachite**
+**Azurite**
+**Cassiterite**
+**Teallite**
+**Galena**
+**Bauxite**
+**Osmium**
+**Platinum**
+**Autunite**
+**Sphalerite**
