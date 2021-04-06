@@ -1,8 +1,8 @@
 The first thing you might know is that all ores are sorted into two main groups: `basic` and `rare`.
 And their rarities heavy depend on these groups.
 
-`basic` = **170** - **200** \
-`rare` = **210** - **240**
+`basic` = 170 - 200 \
+`rare` = 210- 240
 - This means that it is a 1/N chance that chunk will spawn an ore vein. \
 The variation is represented by: `▁▂▃▅▆▇`
 ***
