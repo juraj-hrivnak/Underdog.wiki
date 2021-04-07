@@ -4,6 +4,7 @@ The goal of Underdog modpack is to make things more believable. The overhauled t
 [Discord](https://discord.com/invite/NXNXmdBUk5)
 
 <p align="center">
+  You can also read all this information in-game. In the survival guide book:
   <img src="https://i.imgur.com/lDliSiQ.png">
 </p>
 
