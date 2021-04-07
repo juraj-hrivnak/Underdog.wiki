@@ -4,7 +4,7 @@
 `Weight = 71` **Desert biomes**
 
 <p align="center">
-  <img width="460" height="300" src="https://i.imgur.com/EqCASZm.png">
+  <img src="https://i.imgur.com/EqCASZm.png">
 </p>
 
 
