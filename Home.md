@@ -3,7 +3,9 @@ The goal of Underdog modpack is to make things more believable. The overhauled t
 **Links:** [Curseforge](https://www.curseforge.com/minecraft/modpacks/underdog),
 [Discord](https://discord.com/invite/NXNXmdBUk5)
 
-![](https://i.imgur.com/lDliSiQ.png)
+<p align="center">
+  <img src="https://i.imgur.com/lDliSiQ.png">
+</p>
 
 ## **List of content:**
 [**Home**](https://github.com/juraj-hrivnak/Underdog/wiki)
