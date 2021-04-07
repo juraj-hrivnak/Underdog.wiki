@@ -1,12 +1,12 @@
-The first thing you might know is that all ores are sorted into two main groups: `basic` and `rare`.
+The first thing you might know is that all ores are sorted into two main groups: `common` and `rare`.
 And their rarities heavy depend on these groups.
 
-`basic` = 160 - 200 \
+`common` = 160 - 200 \
 `rare` = 200- 230
 - This means that it is a 1/N chance that chunk will spawn an ore vein. \
 The variation is represented by: `▁▂▃▅▆▇`
 ***
-# Basic:
+# Common:
 ▁ **160** `Malachite` (Copper) \
 ▁ **160** `Azurite` (Copper) \
 ▂ **170** `Coal` \
