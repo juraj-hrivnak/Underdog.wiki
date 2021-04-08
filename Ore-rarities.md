@@ -1,5 +1,5 @@
 The first thing you might know is that all ores are sorted into two main groups: `common` and `rare`.
-And their rarities heavy depend on these groups.
+And their rarity heavy depends on these groups.
 
 `common` = 160 - 200 \
 `rare` = 200- 230
