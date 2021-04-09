@@ -13,7 +13,9 @@ In Underdog, there are layers of stone that generate depend on biomes.
   `Dolomite`, `Limestone`
 
 ***
-Between 50 - 70 blocks, there is always a Composite Rocks layer. And then there are always two other stone layers under and above this layer.
+Between 50 - 70 blocks, there is always a `Composite Rocks` layer. That is composed mainly of `Quartzite`. This layer is also the most unstable and can contain boulders. 
+
+After the `Composite Rocks` layer, there are always two other stone layers under and above.
 ***
 
 Saltwater, Freshwater, Flat, Rocky, Muddy, Eruptive
