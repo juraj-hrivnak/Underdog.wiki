@@ -11,3 +11,7 @@ In Underdog, there are layers of stone that generate depend on biomes.
 
 - Sedimentary: \
   `Dolomite`, `Limestone`
+
+***
+
+Saltwater, Freshwater, Flat, Rocky, Muddy, Eruptive
