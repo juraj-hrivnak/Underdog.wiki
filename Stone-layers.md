@@ -17,5 +17,3 @@ Between 50 - 70 blocks, there is always a `Composite Rocks` layer. That is compo
 
 After the `Composite Rocks` layer, there are always two other stone layers under and above. That can vary depending on biomes.
 ***
-
-Saltwater, Freshwater, Flat, Rocky, Muddy, Eruptive
