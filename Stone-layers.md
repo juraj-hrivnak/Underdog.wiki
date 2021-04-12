@@ -14,7 +14,7 @@ In Underdog, there are layers of stone that generate depend on biomes.
 
 
 <p align="center">
-Stone layers generate in following way: <br>
+Stone layers generate in the following way: <br>
 🔹 ▇▇▇▇▇ <br>
 🔹 ▇▇▇▇▇ <br>
 🔸 ▇▇▇▇▇ <br>
