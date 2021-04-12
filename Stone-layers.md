@@ -12,9 +12,13 @@ In Underdog, there are layers of stone that generate depend on biomes.
 - Sedimentary: \
   `Dolomite`, `Limestone`
 
+
+<p align="center">
+Stone layers generate in following way: <br>
+▇▇▇▇▇ <br>
+▇▇▇▇▇ <br>
 ▇▇▇▇▇
-▇▇▇▇▇
-▇▇▇▇▇
+</p>
 
 ***
 Between 50 - 70 blocks, there is always a `Composite Rocks` layer. That is composed mainly of `Quartzite`. This layer is also the most unstable and can contain boulders. It generates is all the biomes.
