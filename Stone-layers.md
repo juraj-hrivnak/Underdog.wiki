@@ -1,4 +1,4 @@
-In Underdog, there are layers of stone that generate depend on biomes.
+In Underdog, there are layers of stone that generate depending on biomes.
 
 - Igneous Extrusive: \
   `Andesite`, `Basalt`
