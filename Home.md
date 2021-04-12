@@ -5,13 +5,13 @@ The goal of Underdog modpack is to make things more believable. The overhauled t
 
 <p align="center">
   You can also read all this information in-game. In the survival guide book:
-  <img src="https://i.imgur.com/lDliSiQ.png">
+  <img src="https://i.imgur.com/lDliSiQ.png" width="607" height="378">
 </p>
 
 ## **List of content:**
-[**Home**](https://github.com/juraj-hrivnak/Underdog/wiki)
-- **Ores & minerals:** \
+- **The world:** \
 [**Ore rarities**](https://github.com/juraj-hrivnak/Underdog/wiki/Ore-rarities)  
+[**Stone layers**](https://github.com/juraj-hrivnak/Underdog/wiki/Stone-layers)
 
 - [**Biome Weights**](https://github.com/juraj-hrivnak/Underdog/wiki/Biome-Weights)
 ***
