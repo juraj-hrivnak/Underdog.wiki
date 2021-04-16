@@ -27,3 +27,22 @@ Stone layers generate in the following way: <br>
 
 🔹 After the `Composite Rocks` layer, there are always two other stone layers under and above. That can vary depending on biomes.
 ***
+
+_**Ok,** you might think. But where do all the different stones generate, actually?_... Well, let me explain there...
+# Ocurrences of stones
+
+- Sedimentary: \
+  `Dolomite`, `Limestone` \
+  Can be found in: **ocean, rivers, and mountians**
+
+- Metamorphic: \
+  `Quartzite`, `Marble`, `Slate` \
+  Can be found in: **Plains**
+
+- Igneous Extrusive: \
+  `Andesite`, `Basalt`
+  Can be found in: **Taigas**
+
+- Igneous Intrusive: \
+  `Diorite`, `Granite`
+  Can be found in: **Jungles** and **Taigas**
