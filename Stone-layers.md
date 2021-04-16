@@ -33,7 +33,7 @@ _**Ok,** you might think. But where do all the different stones generate, actual
 
 - Sedimentary: \
   `Dolomite`, `Limestone` \
-  Can be found in: **ocean, rivers, and mountians**
+  Can be found in: **ocean**, **rivers**, and **mountians**
 
 - Metamorphic: \
   `Quartzite`, `Marble`, `Slate` \
