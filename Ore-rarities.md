@@ -7,7 +7,7 @@ And their rarity heavy depends on these groups.
 The variation is represented by: `▁▂▃▅▆▇`
 ***
 # Common:
-▁ **160** `Malachite` (Copper) **Metamorphic** & **Sedimentary**
+▁ **160** `Malachite` (Copper) **Metamorphic** & **Sedimentary** \
 ▁ **160** `Azurite` (Copper) **Metamorphic** & **Sedimentary** \
 ▂ **170** `Coal` **Sedimentary** \
 ▂ **170** `Assorted Quartz` (Quartz / Certus Quartz) **Metamorphic** \
