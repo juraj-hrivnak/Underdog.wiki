@@ -7,26 +7,26 @@ And their rarity heavy depends on these groups.
 The variation is represented by: `▁▂▃▅▆▇`
 ***
 # Common:
-▁ **160** `Malachite` (Copper) **Metamorphic** & **Sedimentary** \
-▁ **160** `Azurite` (Copper) **Metamorphic** & **Sedimentary** \
-▂ **170** `Coal` **Sedimentary** \
-▂ **170** `Assorted Quartz` (Quartz / Certus Quartz) **Metamorphic** \
-▂ **170** `Bauxite` (Aluminum) **Sedimentary** \
-▃ **180** `Galena` (Lead / Silver) **Metamorphic** \
-▃ **180** `Cassiterite` (Tin) **Igneous Intrusive** \
-▃ **180** `Teallite` (Tin) **Metamorphic** \
-▃ **180** `Autunite` (Uranium) **Igneous Intrusive** \
-▅ **190** `Hematite` (Iron) **Igneous Extrusive** \
-▅ **190** `Limonite` (Iron) **Sedimentary** \
-▇ **200** `Lapis` **Metamorphic** \
-▇ **200** `Cinnabar` (Redstone) **Igneous Extrusive**
+▁ **160** `Malachite` (Copper) \
+▁ **160** `Azurite` (Copper) \
+▂ **170** `Coal` \
+▂ **170** `Assorted Quartz` \
+▂ **170** `Bauxite` (Aluminum) \
+▃ **180** `Galena` (Lead / Silver) \
+▃ **180** `Cassiterite` (Tin) \
+▃ **180** `Teallite` (Tin) \
+▃ **180** `Autunite` (Uranium) \
+▅ **190** `Hematite` (Iron) \
+▅ **190** `Limonite` (Iron) \
+▇ **200** `Lapis` \
+▇ **200** `Cinnabar` (Redstone)
 ***
 # Rare:
-▂ **210** `Gold` **Igneous Extrusive** & **Igneous Intrusive** \
-▃ **220** `Kimberlite` (Diamonds) **Igneous Intrusive** \
-▃ **220** `Beryl` (Emeralds) **Igneous Intrusive** \
-▅ **230** `Sphalerite` (Zinc) **Metamorphic** \
-▇ **230** `Platinum` **Igneous Extrusive** & **Igneous Intrusive** \
+▂ **210** `Gold` \
+▃ **220** `Kimberlite` (Diamonds) \
+▃ **220** `Beryl` (Emeralds) \
+▅ **230** `Sphalerite` (Zinc) \
+▇ **230** `Platinum` \
 ▇ **230** `Osmium` (Generated in the same vein as Platinum)
 ***
 |                   	| `Malachite`<br>`Azurite` 	| `Coal` 	| `Assorted`<br>`Quartz` 	| `Bauxite` 	| `Galena` 	| `Cassiterite` 	|
