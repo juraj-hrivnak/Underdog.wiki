@@ -29,7 +29,7 @@ The variation is represented by: `▁▂▃▅▆▇`
 ▇ **230** `Platinum` **Igneous Extrusive** & **Igneous Intrusive** \
 ▇ **230** `Osmium` (Generated in the same vein as Platinum)
 ***
-|  	| `Malachite` \<br><br>`Azurite` 	| `Coal` 	| `Assorted Quartz` 	| `Bauxite` 	| `Galena` 	| `Cassiterite` 	| `Teallite` 	| `Autunite` 	| `Hematite` 	| `Limonite` 	| `Lapis` 	| `Cinnabar` 	|
+|  	| `Malachite`<br>`Azurite` 	| `Coal` 	| `Assorted`<br>`Quartz` 	| `Bauxite` 	| `Galena` 	| `Cassiterite` 	| `Teallite` 	| `Autunite` 	| `Hematite` 	| `Limonite` 	| `Lapis` 	| `Cinnabar` 	|
 |:-:	|:-:	|:-:	|:-:	|:-:	|:-:	|:-:	|:-:	|:-:	|:-:	|:-:	|:-:	|:-:	|
 | Igneous Extrusive 	|  	|  	|  	|  	|  	|  	|  	|  	| x 	|  	|  	|  	|
 | Igneous Intrusive 	|  	|  	|  	|  	|  	| x 	|  	| x 	|  	|  	|  	| x 	|
