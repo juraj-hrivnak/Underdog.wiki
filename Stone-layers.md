@@ -1,5 +1,7 @@
 In Underdog, there are layers of stone that generate depending on biomes.
 
+Icy Cold Warm Desert
+
 - Igneous Extrusive: \
   `Andesite`, `Basalt`
 
