@@ -42,7 +42,7 @@ The variation is represented by: `▁▂▃▅▆▇`
 | Igneous Intrusive 	|            	|      x     	|            	|            	|         	|      x     	|
 |    Metamorphic    	|      x     	|            	|            	|            	|    x    	|            	|
 |    Sedimentary    	|            	|            	|            	|      x     	|         	|            	|
-
+***
 |  	| `Gold` 	| `Kimberlite` 	| `Beryl` 	| `Sphalerite` 	| `Platinum`<br>`Osmium` 	|
 |:-:	|:-:	|:-:	|:-:	|:-:	|:-:	|
 | Igneous Extrusive 	| x 	|  	|  	|  	| x 	|
