@@ -49,3 +49,5 @@ Well, let me explain there...
 - Igneous Intrusive: \
   `Diorite`, `Granite`
   Can be found in: **Jungles** and **Taigas**
+
+![](https://lh3.googleusercontent.com/proxy/x_0qs3gANpyfb_EfzyyQ59qL8CYjT64LaYVS7QM5ydqOYAtblMFGhgiTXFjiQ_QjDULKErnmWhEci_nPIU1k6qjzFhzDgA)
