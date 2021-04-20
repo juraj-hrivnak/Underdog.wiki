@@ -12,7 +12,7 @@ Icy Cold Warm Desert
   `Quartzite`, `Marble`, `Slate`
 
 - Sedimentary: \
-  `Dolomite`, `Limestone`
+  `Dolomite`, `Limestone`, `Sandstone`
 
 
 <p align="center">
