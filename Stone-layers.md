@@ -18,11 +18,11 @@ In Underdog, there are layers of stone that generate depending on biomes.
 
 <p align="center">
 Stone layers generate in the following way: <br>
-🔹 ▇▇▇▇▇ <br>
-🔹 ▇▇▇▇▇ <br>
-🔸 ▇▇▇▇▇ <br>
-🔹 ▇▇▇▇▇ <br>
-🔹 ▇▇▇▇▇
+Igneous Extrusive 🔹 <br>
+Sedimentary 🔹 <br>
+Composite 🔸 <br>
+Metamorphic 🔹 <br>
+Igneous Intrusive 🔹
 </p>
 
 ***
