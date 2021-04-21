@@ -3,14 +3,15 @@ In Underdog, there are layers of stone that generate depending on biomes.
 
 - Igneous Extrusive: \
   `Andesite`, `Basalt` \
-  **(Top)**
+  **(Upper Top)**
 
 - Igneous Intrusive: \
   `Diorite`, `Granite`
+  (Underground)
 
 - Metamorphic: \
   `Quartzite`, `Marble`, `Slate` \
-  **(Bottom)**
+  **(Underground top)**
 
 - Sedimentary: \
   `Dolomite`, `Limestone`, `Sandstone` \
