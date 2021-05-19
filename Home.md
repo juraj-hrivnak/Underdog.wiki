@@ -8,14 +8,6 @@ The goal of Underdog modpack is to make things more believable. The overhauled t
   <img src="https://i.imgur.com/lDliSiQ.png" width="607" height="378">
 </p>
 
-## **List of content:**
-- **The world:** \
-[**Ore rarities**](https://github.com/juraj-hrivnak/Underdog/wiki/Ore-rarities)  
-[**Stone layers**](https://github.com/juraj-hrivnak/Underdog/wiki/Stone-layers)
-
-- [**Biome Weights**](https://github.com/juraj-hrivnak/Underdog/wiki/Biome-Weights)
-***
-
 
 <!-- **Implemented**
 ```diff
