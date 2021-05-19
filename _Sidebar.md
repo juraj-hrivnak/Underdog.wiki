@@ -1,7 +1,6 @@
 ## **List of content:**
 ### [**Home**](https://github.com/juraj-hrivnak/Underdog/wiki)
-**Instalation:** \
-
+- **Instalation:** \
 - **The world:** \
 [**Ore rarities**](https://github.com/juraj-hrivnak/Underdog/wiki/Ore-rarities)  
 [**Stone layers**](https://github.com/juraj-hrivnak/Underdog/wiki/Stone-layers)
