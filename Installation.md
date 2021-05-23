@@ -1,3 +1,9 @@
+<p align="right">
+  <a href="Home">➔ BACK</a>
+  <a href="Home">➔ HOME</a>
+  <a href="Starting Seeds">➔ NEXT</a>
+</p>
+
 # Setting up Underdog modpack
 
 * [TL;DR](#TLDR)
