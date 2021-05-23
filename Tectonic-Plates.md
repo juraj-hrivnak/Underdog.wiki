@@ -1,1 +1,1 @@
-![](http://2.bp.blogspot.com/-umm_ixTiXIU/TesLWKvDwGI/AAAAAAAABEo/E2hdusJ2UEY/s1600/illustrations_Convergent_Boundary.jpg)
+![](https://github.com/juraj-hrivnak/Underdog/blob/slave/.github/tectonic_plates.png?raw=true)
