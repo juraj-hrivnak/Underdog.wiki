@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="Installation">⏎</a>
+  <a href="Ore Rarities">➔ NEXT</a>
+</p>
+
 ```less
 -5406804446444431378
 ```
