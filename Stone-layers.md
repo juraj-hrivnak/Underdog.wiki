@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="Tectonic-Plates">⏎</a>
+  <a href="Biome-Weights">➔ NEXT</a>
+</p>
+
 In Underdog, there are layers of stone that generate depending on biomes.
 
 
