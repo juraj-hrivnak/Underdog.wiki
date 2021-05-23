@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="Stone-Layers">⏎</a>
+  <a href="Biome-Weights"></a>
+</p>
+
 `Weight = 48` **Icy biomes** \
 `Weight = 39` **Cold biomes** \
 `Weight = 145` **Warm biomes** \
