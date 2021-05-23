@@ -2,7 +2,6 @@
   <a href="Installation">➔ NEXT</a>
 </p>
 
-
 # About Underdog
 The goal of Underdog modpack is to make things more believable. The overhauled terrain generation creates a beautiful, varied background as a canvas to start your builds. \
 **Links:** [Curseforge](https://www.curseforge.com/minecraft/modpacks/underdog),
