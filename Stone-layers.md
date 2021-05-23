@@ -6,7 +6,7 @@ In Underdog, there are layers of stone that generate depending on biomes.
   **(Upper Top)**
 
 - Igneous Intrusive: \
-  `Diorite`, `Granite` \
+  `Diorite`, `Granite`, `Gabbro` \
   **(Underground)**
 
 - Metamorphic: \
@@ -20,9 +20,9 @@ In Underdog, there are layers of stone that generate depending on biomes.
 <p align="center">
 Stone layers generate in the following way: <br>
 Igneous Extrusive 🔹 <br>
-Sedimentary 🔹 <br>
+Any 🔹 <br>
 Composite Rocks 🔸 <br>
-Metamorphic 🔹 <br>
+Any🔹 <br>
 Igneous Intrusive 🔹
 </p>
 
