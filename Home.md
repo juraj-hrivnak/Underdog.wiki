@@ -67,6 +67,8 @@ under her, as the underdog in this turbulent world."
 
 ```diff
 - Realistic atmosphere
+* The feel of the real world is highly recreated in this pack, with the use of various mods.
+* There is blowing wind, storms, cyclones...
 ```
 ***
 
