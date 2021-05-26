@@ -40,7 +40,6 @@ under her, as the underdog in this turbulent world."
 <p align="center">
   All information about the main mechanics are possible to read in-game. In the survival guide book:
   <img src="https://i.imgur.com/lDliSiQ.png" width="607" height="378">
-  Texture by me.
 </p>
 
 ***
