@@ -32,6 +32,7 @@ under her, as the underdog in this turbulent world."
 ```diff
 - Quests
 ```
+- There are various quests to guide you through the main mods and the main progression.
 ![](https://media.discordapp.net/attachments/799573711442542613/839854541653672006/2021-05-06_15.20.44.png?width=840&height=473)
 ![](https://media.discordapp.net/attachments/799573711442542613/839854632755134484/2021-05-06_15.21.07.png?width=840&height=473)
 ![](https://media.discordapp.net/attachments/799573711442542613/839854617495994368/2021-05-06_15.21.02.png?width=840&height=473)
