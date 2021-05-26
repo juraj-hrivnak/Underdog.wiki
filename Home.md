@@ -37,6 +37,13 @@ under her, as the underdog in this turbulent world."
 ```diff
 - Realistic world generation
 ```
+- Handpicked biome generation weights based on real-world percentages.
+(This also means that no unrealistic biomes will generate. For example `Mooshroom Island`)
+- Stratification based on biomes.
+- Ore generation is totally overhauled.
+- Tectonic plates.
+- Underground water reservoirs.
+
 
 ```diff
 - Realistic atmosphere
@@ -57,10 +64,6 @@ under her, as the underdog in this turbulent world."
 ```diff
 - Unrealistic block/item replacements (By renaming/retexturing/changing recipe or remodelling)
 ```
-
-
-- Heavy tweaked biome generation weights based on real-world percentages
-- Stratification based on biomes
 
 ```diff
 - Seasons + Weather2 + DynamicSuroundings working together
