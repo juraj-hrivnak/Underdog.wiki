@@ -7,8 +7,8 @@
 </p>
 
 ```less
-The chaotic nature of the wild is indubitable, as is the position of man
-under her, as the underdog in this turbulent world.
+- "The chaotic nature of the wild is indubitable, as is the position of man
+under her, as the underdog in this turbulent world."
 ```
 
 # About
