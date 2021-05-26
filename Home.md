@@ -51,11 +51,18 @@ under her, as the underdog in this turbulent world."
 - Tectonic plates.
 - Underground water reservoirs.
 ![](https://i.redd.it/hfppvymhnwt61.png)
+![](https://media.discordapp.net/attachments/813083504115580928/835510820686921758/quartzite_big.png)
 ![](https://media.discordapp.net/attachments/799573711442542613/834760899457581056/limestone_big.png)
 ![](https://media.discordapp.net/attachments/799573711442542613/834779313260855306/marble_big.png)
 ![](https://media.discordapp.net/attachments/799573711442542613/835489146650230794/granite_big.png)
 ![](https://media.discordapp.net/attachments/799573711442542613/835537712882515998/2021-04-24_17.27.25.png?width=840&height=473)
 ![](https://media.discordapp.net/attachments/799573711442542613/843528755644465212/2021-05-16_18.08.28.png?width=1080&height=355)
+![](https://media.discordapp.net/attachments/813083504115580928/814246227322732574/2021-02-21_13.25.23.png?width=840&height=473)
+![](https://media.discordapp.net/attachments/813083504115580928/839229962937958440/2021-05-02_21.59.51.png?width=840&height=473)
+![](https://media.discordapp.net/attachments/813083504115580928/823631516961603604/2021-02-13_17.27.52.png?width=840&height=473)
+![](https://media.discordapp.net/attachments/813083504115580928/823631653544001596/2021-03-10_23.48.27.png?width=840&height=473)
+![](https://media.discordapp.net/attachments/813083504115580928/814246226857426974/2021-02-21_13.48.43.png?width=840&height=473)
+![](https://media.discordapp.net/attachments/813083504115580928/813338010829455420/2021-02-09_18_1.png?width=840&height=473)
 ***
 
 ```diff
