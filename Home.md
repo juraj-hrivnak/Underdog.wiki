@@ -86,7 +86,7 @@ under her, as the underdog in this turbulent world."
 ```
 - Instead of wooden planks block, you use `lumber` to craft things.
 ![](https://media.discordapp.net/attachments/799573711442542613/823625573058084874/stiched_lumber.png?width=540&height=473)
-- So all recipes containing planks now looks like this:
+- So all recipes containing planks now looks like this: \
 ![](https://media.discordapp.net/attachments/799573711442542613/826566439422656572/2021-03-30_23.12.44.png)
 ***
 
