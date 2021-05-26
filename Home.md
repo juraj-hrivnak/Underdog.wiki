@@ -25,14 +25,17 @@ under her, as the underdog in this turbulent world."
 ```diff
 - Truly no magic
 ```
+***
 
 ```diff
 - Quests
 ```
+***
 
 ```diff
 - In-Game guide book
 ```
+***
 
 ```diff
 - Realistic world generation
@@ -43,31 +46,37 @@ under her, as the underdog in this turbulent world."
 - Ore generation is totally overhauled.
 - Tectonic plates.
 - Underground water reservoirs.
-
+***
 
 ```diff
 - Realistic atmosphere
 ```
+***
 
 ```diff
 - Gravity
 ```
+***
 
 ```diff
 - Custom Woodworking (Chopping wood to firewood + using lumber in the recipes)
 ```
+***
 
 ```diff
 - Custom Skills & GameStages/JourneyMapStages
 ```
+***
 
 ```diff
 - Unrealistic block/item replacements (By renaming/retexturing/changing recipe or remodelling)
 ```
+***
 
 ```diff
 - Seasons + Weather2 + DynamicSuroundings working together
 ```
+***
 
 > And much more I just can't remember now... :O
 
