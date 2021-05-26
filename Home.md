@@ -40,7 +40,7 @@ under her, as the underdog in this turbulent world."
 ```diff
 - Realistic world generation
 ```
-- Handpicked biome generation weights based on real-world percentages.
+- Handpicked biome generation weights based on real-world percentages. \
 (This also means that no unrealistic biomes will generate. For example `Mooshroom Island`)
 - Stratification based on biomes.
 - Ore generation is totally overhauled.
