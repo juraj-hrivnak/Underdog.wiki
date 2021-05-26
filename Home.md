@@ -50,6 +50,12 @@ under her, as the underdog in this turbulent world."
 - Ore generation is totally overhauled.
 - Tectonic plates.
 - Underground water reservoirs.
+![](https://i.redd.it/hfppvymhnwt61.png)
+![](https://media.discordapp.net/attachments/799573711442542613/834760899457581056/limestone_big.png)
+![](https://media.discordapp.net/attachments/799573711442542613/834779313260855306/marble_big.png)
+![](https://media.discordapp.net/attachments/799573711442542613/835489146650230794/granite_big.png)
+![](https://media.discordapp.net/attachments/799573711442542613/835537712882515998/2021-04-24_17.27.25.png?width=840&height=473)
+![](https://media.discordapp.net/attachments/799573711442542613/843528755644465212/2021-05-16_18.08.28.png?width=1080&height=355)
 ***
 
 ```diff
