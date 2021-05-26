@@ -1,1 +1,1 @@
-frgtzi
+© Juraj Hrivnák 2021
