@@ -25,6 +25,7 @@ under her, as the underdog in this turbulent world."
 **Implemented**
 ```diff
 - Truly no magic
+- Quests
 - Realistic world generation
 - Realistic atmosphere
 - Gravity
@@ -34,12 +35,7 @@ under her, as the underdog in this turbulent world."
 - Heavy tweaked biome generation weights based on real-world percentages
 - Stratification based on biomes
 - Seasons + Weather2 + DynamicSuroundings working together
-```
-**To be implemented =**
-```diff
-- Quests
-- Tools progression
-- More block/item replacements
+And much more I just can't remember now... :D
 ```
 
 ## Progression:
