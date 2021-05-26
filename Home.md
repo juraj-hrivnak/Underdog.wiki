@@ -24,9 +24,11 @@ under her, as the underdog in this turbulent world."
 # Features
 **Implemented**
 ```diff
-- Custom ore generation
+- Truly no magic
+- Realistic world generation
+- Realistic atmosphere
 - Gravity
-- Custom WoodWorking (Chopping wood to firewood + using lumber in recipes)
+- Custom Woodworking (Chopping wood to firewood + using lumber in recipes)
 - Custom Skills/JourneyMapStages
 - Unrealistic block/item replacements (Renaming/Retexturing/Remodeling)
 - Heavy tweaked biome generation weights based on real-world percentages
