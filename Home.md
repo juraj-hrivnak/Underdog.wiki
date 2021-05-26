@@ -54,7 +54,7 @@ under her, as the underdog in this turbulent world."
 - Tectonic plates.
 - Underground water reservoirs.
 ![](https://i.redd.it/hfppvymhnwt61.png)
-* New textures for rocks.
+* New textures for rocks. \
 ![](https://media.discordapp.net/attachments/813083504115580928/835510820686921758/quartzite_big.png)
 ![](https://media.discordapp.net/attachments/799573711442542613/834760899457581056/limestone_big.png)
 ![](https://media.discordapp.net/attachments/799573711442542613/834779313260855306/marble_big.png)
