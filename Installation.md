@@ -32,7 +32,7 @@ Follow the below steps to use recommended settings.
 
 * Paste the below arguments into the `Additional Arguments textbox`
 
-```
+```diff
 -version:1.8+
 -XX:+UseG1GC
 -Dsun.rmi.dgc.server.gcInterval=2147483646
