@@ -16,11 +16,6 @@ under her, as the underdog in this turbulent world."
 **Links:** [Curseforge](https://www.curseforge.com/minecraft/modpacks/underdog),
 [Discord](https://discord.com/invite/NXNXmdBUk5)
 
-<p align="center">
-  You can also read all this information in-game. In the survival guide book:
-  <img src="https://i.imgur.com/lDliSiQ.png" width="607" height="378">
-</p>
-
 # Features:
 ```diff
 - Truly no magic
@@ -41,6 +36,13 @@ under her, as the underdog in this turbulent world."
 ```diff
 - In-Game guide book
 ```
+
+<p align="center">
+  All information about the main mechanics are possible to read in-game. In the survival guide book:
+  <img src="https://i.imgur.com/lDliSiQ.png" width="607" height="378">
+  Texture by me.
+</p>
+
 ***
 
 ```diff
