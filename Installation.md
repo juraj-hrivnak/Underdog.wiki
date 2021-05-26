@@ -75,9 +75,9 @@ Never allocate more than your PC can spare.
 
 Assigning more than 8GB is never recommend, as you may actually get worse performance. If you're using shaders or a high-resolution resource pack, the maximum is 10GB.
 
-| Recommended RAM |
-| :-------------: |
-|     **6.5**     |
+| Recommended RAM (in GB) |
+| :---------------------: |
+|         **6.5**         |
 
 ***
 
