@@ -21,7 +21,7 @@ under her, as the underdog in this turbulent world."
 - Truly no magic
 ```
 - No unrealistic creatures can spawn. They are replaced with wild animals that fight back. And weather events.
-> (Yeah, but a good thing to note is that not all animals fight back. That depends on what animal it is)
+> (Yeah, but a good thing to note is that not all animals fight back. That depends on what animal it is. Most of the animals will just panic)
 - Unrealistic block/item are replaced (Using renaming/retexturing/changing recipe or remodelling) with something reasonable and realistic.
 ***
 
