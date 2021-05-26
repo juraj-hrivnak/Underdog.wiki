@@ -24,19 +24,49 @@ under her, as the underdog in this turbulent world."
 # Features:
 ```diff
 - Truly no magic
+```
+
+```diff
 - Quests
+```
+
+```diff
 - In-Game guide book
+```
+
+```diff
 - Realistic world generation
+```
+
+```diff
 - Realistic atmosphere
+```
+
+```diff
 - Gravity
+```
+
+```diff
 - Custom Woodworking (Chopping wood to firewood + using lumber in the recipes)
-- Custom Skills / JourneyMapStages
+```
+
+```diff
+- Custom Skills & GameStages/JourneyMapStages
+```
+
+```diff
 - Unrealistic block/item replacements (By renaming/retexturing/changing recipe or remodelling)
+```
+
+
 - Heavy tweaked biome generation weights based on real-world percentages
 - Stratification based on biomes
+
+```diff
 - Seasons + Weather2 + DynamicSuroundings working together
-And much more I just can't remember now... :O
 ```
+
+> And much more I just can't remember now... :O
 
 ## Progression:
 ![](https://embed.creately.com/8FzthEuGsW3?token=hAJaaOMR47chpNM0&type=svg)
