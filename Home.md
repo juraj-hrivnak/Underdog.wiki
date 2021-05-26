@@ -82,8 +82,9 @@ under her, as the underdog in this turbulent world."
 ***
 
 ```diff
-- Custom Woodworking (Chopping wood to firewood + using lumber in the recipes)
+- Custom Woodworking System (Chopping wood to firewood + using lumber in the recipes)
 ```
+![](https://media.discordapp.net/attachments/799573711442542613/823625573058084874/stiched_lumber.png?width=540&height=473)
 ***
 
 ```diff
