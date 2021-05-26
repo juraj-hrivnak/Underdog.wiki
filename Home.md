@@ -22,7 +22,6 @@ under her, as the underdog in this turbulent world."
 </p>
 
 # Features:
-**Implemented**
 ```diff
 - Truly no magic
 - Quests
