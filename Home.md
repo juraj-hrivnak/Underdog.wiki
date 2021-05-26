@@ -12,7 +12,7 @@ under her, as the underdog in this turbulent world."
 ```
 
 # About
-The goal of Underdog modpack is to make things more believable. The overhauled terrain generation creates a beautiful, varied background as a canvas to start your builds. \
+- The goal of Underdog modpack is to make things more believable. The overhauled terrain generation creates a beautiful, varied background as a canvas to start your builds. \
 **Links:** [Curseforge](https://www.curseforge.com/minecraft/modpacks/underdog),
 [Discord](https://discord.com/invite/NXNXmdBUk5)
 
@@ -21,8 +21,8 @@ The goal of Underdog modpack is to make things more believable. The overhauled t
   <img src="https://i.imgur.com/lDliSiQ.png" width="607" height="378">
 </p>
 
-
-<!-- **Implemented**
+# Features
+**Implemented**
 ```diff
 - Custom ore generation
 - Gravity
@@ -41,4 +41,4 @@ The goal of Underdog modpack is to make things more believable. The overhauled t
 ```
 
 ## Progression:
-![](https://embed.creately.com/8FzthEuGsW3?token=hAJaaOMR47chpNM0&type=svg) -->
+![](https://embed.creately.com/8FzthEuGsW3?token=hAJaaOMR47chpNM0&type=svg)
