@@ -25,11 +25,15 @@ under her, as the underdog in this turbulent world."
 ```diff
 - Truly no magic
 ```
+- Unrealistic block/item replacements (By renaming/retexturing/changing recipe or remodelling)
 ***
 
 ```diff
 - Quests
 ```
+![](https://media.discordapp.net/attachments/799573711442542613/839854541653672006/2021-05-06_15.20.44.png?width=840&height=473)
+![](https://media.discordapp.net/attachments/799573711442542613/839854632755134484/2021-05-06_15.21.07.png?width=840&height=473)
+![](https://media.discordapp.net/attachments/799573711442542613/839854617495994368/2021-05-06_15.21.02.png?width=840&height=473)
 ***
 
 ```diff
@@ -69,13 +73,9 @@ under her, as the underdog in this turbulent world."
 ***
 
 ```diff
-- Unrealistic block/item replacements (By renaming/retexturing/changing recipe or remodelling)
-```
-***
-
-```diff
 - Seasons + Weather2 + DynamicSuroundings working together
 ```
+Yeah! Just like you hear! It's possible, somehow.
 ***
 
 > And much more I just can't remember now... :O
