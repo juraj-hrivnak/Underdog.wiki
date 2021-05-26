@@ -6,6 +6,10 @@
 <img src="https://i.imgur.com/qzhnq6P.png">
 </p>
 
+```less
+The chaotic nature of the wild is indubitable, as is the position of man under her, as the underdog in this turbulent world.
+```
+
 # About
 The goal of Underdog modpack is to make things more believable. The overhauled terrain generation creates a beautiful, varied background as a canvas to start your builds. \
 **Links:** [Curseforge](https://www.curseforge.com/minecraft/modpacks/underdog),
