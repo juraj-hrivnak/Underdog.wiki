@@ -26,12 +26,13 @@ under her, as the underdog in this turbulent world."
 ```diff
 - Truly no magic
 - Quests
+- In-Game guide book
 - Realistic world generation
 - Realistic atmosphere
 - Gravity
-- Custom Woodworking (Chopping wood to firewood + using lumber in recipes)
-- Custom Skills/JourneyMapStages
-- Unrealistic block/item replacements (Renaming/Retexturing/Remodeling)
+- Custom Woodworking (Chopping wood to firewood + using lumber in the recipes)
+- Custom Skills / JourneyMapStages
+- Unrealistic block/item replacements (By renaming/retexturing/changing recipe or remodelling)
 - Heavy tweaked biome generation weights based on real-world percentages
 - Stratification based on biomes
 - Seasons + Weather2 + DynamicSuroundings working together
