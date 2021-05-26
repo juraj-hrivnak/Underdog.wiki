@@ -25,6 +25,7 @@ under her, as the underdog in this turbulent world."
 ```diff
 - Truly no magic
 ```
+- No unrealistic creatures can spawn.
 - Unrealistic block/item replacements (By renaming/retexturing/changing recipe or remodelling)
 ***
 
