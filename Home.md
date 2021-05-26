@@ -45,6 +45,7 @@ And much more I just can't remember now... :O
 Goes to...
 - The whole **TerraFirmaCraft** dev. team. A lot of inspiration is taken from them.
 - **Foreck** and Rebirth Of The Night modpack.
+- **EthosLab** for a lot of QoL. ideas from his videos.
 - **Simon Stalenhag** for the inspiration in the atmosphere.
 - **Mekamis** for fixing some incompatibilities in the MAtmos.
 - **anatawa12** for helping me with updating the Forge Gradle.
