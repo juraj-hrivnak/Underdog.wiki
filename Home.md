@@ -47,4 +47,5 @@ Goes to...
 - **Foreck** and Rebirth Of The Night modpack.
 - **Simon Stalenhag** for the inspiration in the atmosphere.
 - **Mekamis** for fixing some incompatibilities in the MAtmos.
+- **anatawa12** for helping me with updating the Forge Gradle.
 - **Rynzier** for the packs' slogan and a good amount of feedback.
