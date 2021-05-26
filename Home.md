@@ -20,8 +20,9 @@ under her, as the underdog in this turbulent world."
 ```diff
 - Truly no magic
 ```
-- No unrealistic creatures can spawn.
-- Unrealistic block/item replacements (By renaming/retexturing/changing recipe or remodelling)
+- No unrealistic creatures can spawn. They are replaced with wild animals that are fighting back. And weather events.
+> (Yeah, but a good thing to note is that not all animals are fighting back. That depends on what animal it is)
+- Unrealistic block/item are replaced (Using renaming/retexturing/changing recipe or remodelling) with something reasonable and realistic.
 ***
 
 ```diff
