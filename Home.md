@@ -70,6 +70,7 @@ under her, as the underdog in this turbulent world."
 
 ## Progression:
 ![](https://embed.creately.com/8FzthEuGsW3?token=hAJaaOMR47chpNM0&type=svg)
+After you get your first machine, you can start to automate thing heavily.
 
 # Credits:
 Goes to...
