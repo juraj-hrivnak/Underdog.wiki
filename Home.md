@@ -35,7 +35,7 @@ under her, as the underdog in this turbulent world."
 - Heavy tweaked biome generation weights based on real-world percentages
 - Stratification based on biomes
 - Seasons + Weather2 + DynamicSuroundings working together
-And much more I just can't remember now... :D
+And much more I just can't remember now... :O
 ```
 
 ## Progression:
