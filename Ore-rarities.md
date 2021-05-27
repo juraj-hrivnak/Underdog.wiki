@@ -29,7 +29,7 @@ The variation is represented by: `▁▂▃▅▆▇`
 # Rare:
 ▂ **210** `Gold` \
 ▃ **220** `Kimberlite` (Diamonds) \
-▃ **220** `Beryl` (Emeralds) \
+▃ **220** `Beryl` (Emeralds / Berylium) \
 ▅ **230** `Sphalerite` (Zinc) \
 ▇ **230** `Platinum` \
 ▇ **230** `Osmium` (Generated in the same vein as Platinum)
