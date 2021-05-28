@@ -9,13 +9,13 @@
 - Sheeted dikes
 - _Layered_ Gabbro _Kimberlite_ _Topaz_
 - Layered Peridotite
-- Magma (`Lithosphere`)
+- Magma
 
 **(2)** `Continental Crust`
 - Sediments
 - Granite
 - Peridotite _Topaz_
-- Magma (`Lithosphere`)
+- Magma
 
 **(3)** `Lithosphere` \
 **(4)** `Asthenosphere` \
