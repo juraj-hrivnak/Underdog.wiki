@@ -7,8 +7,8 @@
 - Sediments
 - Pillowed Basalt
 - Sheeted dikes
-- Gabbro
-- Peridotite _Topaz_
+- _Layered_ Gabbro _Kimberlite_ _Topaz_
+- Layered Peridotite
 - Magma (`Lithosphere`)
 
 **(2)** `Continental Crust`
