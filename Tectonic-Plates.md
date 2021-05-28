@@ -13,7 +13,7 @@
 
 **(2)** `Continental Crust`
 - Granite
-- Peridotite _Topaz_
+- Peridotite _Kimberlite_ _Topaz_
 - Magma
 
 **(3)** `Lithosphere` \
