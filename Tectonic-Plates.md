@@ -12,7 +12,6 @@
 - Magma
 
 **(2)** `Continental Crust`
-- Sediments
 - Granite
 - Peridotite _Topaz_
 - Magma
