@@ -6,13 +6,13 @@
 **(1)** `Oceanic Crust` \
 - Sediments
 - Basalt/Gabbro
-Silicate minerals (Topaz)
+- Silicate minerals (Topaz)
 - Magma
 
 **(2)** `Continental Crust` \
 - Sediments
 - Granite
-Silicate minerals (Topaz)
+- Silicate minerals (Topaz)
 - Magma
 **(3)** `Lithosphere` \
 **(4)** `Asthenosphere` \
