@@ -5,15 +5,17 @@
 
 **(1)** `Oceanic Crust`
 - Sediments
-- Basalt/Gabbro
-- Silicate minerals (Topaz)
-- Magma \
+- Pillowed Basalt
+- Sheeted dikes
+- Gabbro
+- Peridotite _Topaz_
+- Magma (`Lithosphere`)
 
 **(2)** `Continental Crust`
 - Sediments
 - Granite
-- Silicate minerals (Topaz)
-- Magma \
+- Peridotite _Topaz_
+- Magma (`Lithosphere`)
 
 **(3)** `Lithosphere` \
 **(4)** `Asthenosphere` \
