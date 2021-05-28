@@ -3,17 +3,18 @@
   <a href="Stone-Layers">➔ NEXT</a>
 </p>
 
-**(1)** `Oceanic Crust` \
+**(1)** `Oceanic Crust`
 - Sediments
 - Basalt/Gabbro
 - Silicate minerals (Topaz)
-- Magma
+- Magma \
 
-**(2)** `Continental Crust` \
+**(2)** `Continental Crust`
 - Sediments
 - Granite
 - Silicate minerals (Topaz)
-- Magma
+- Magma \
+
 **(3)** `Lithosphere` \
 **(4)** `Asthenosphere` \
 **(5)** `Trench` \
