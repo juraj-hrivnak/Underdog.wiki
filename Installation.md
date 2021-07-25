@@ -116,7 +116,16 @@ The one you need is `Windows Offline (64-bit)`
 
 For optimal performance, we recommend that you use these [Java arguments](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/):
 
-`-version:1.8+ -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M`
+```diff
+-version:1.8+
+-XX:+UseG1GC
+-Dsun.rmi.dgc.server.gcInterval=2147483646
+-XX:+UnlockExperimentalVMOptions
+-XX:G1NewSizePercent=20
+-XX:G1ReservePercent=20
+-XX:MaxGCPauseMillis=50
+-XX:G1HeapRegionSize=32M
+```
 
 To set Java arguments using CurseForge, follow these steps:
 
