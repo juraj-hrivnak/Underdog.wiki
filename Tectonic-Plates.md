@@ -21,4 +21,4 @@
 **(5)** `Trench` \
 **(6)** `Melting`
 
-![](tectonic_plates.png)
+![](.github/tectonic_plates.png)
