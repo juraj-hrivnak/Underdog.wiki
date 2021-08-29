@@ -21,4 +21,4 @@
 **(5)** `Trench` \
 **(6)** `Melting`
 
-![](https://github.com/juraj-hrivnak/Underdog/blob/slave/.github/tectonic_plates.png?raw=true)
+![](tectonic_plates.png)
