@@ -22,7 +22,7 @@ man under her, as the underdog in this turbulent world."
 ```
 - No unrealistic creatures can spawn. They are replaced with wild animals that fight back. And weather events.
 > (Yeah, but a good thing to note is that not all animals fight back. That depends on what animal it is. Some of the animals will just panic)
-- Unrealistic block/item are replaced (Using renaming/retexturing/changing recipe or remodelling) with something reasonable and realistic.
+- Unrealistic blocks/items are replaced (Using renaming/retexturing/changing recipe or remodelling) with something reasonable and realistic.
 ***
 
 ```diff
@@ -89,7 +89,7 @@ man under her, as the underdog in this turbulent world."
 ```
 - Instead of wooden planks block, you use `lumber` to craft things.
 ![](https://media.discordapp.net/attachments/799573711442542613/823625573058084874/stiched_lumber.png?width=540&height=473)
-- So all recipes containing planks now looks like this: \
+- So all recipes containing planks now look like this: \
 ![](https://media.discordapp.net/attachments/799573711442542613/826566439422656572/2021-03-30_23.12.44.png)
 ***
 
@@ -108,7 +108,7 @@ Yeah! Just like you hear! It's possible, somehow.
 
 ## Progression:
 ![](https://embed.creately.com/8FzthEuGsW3?token=hAJaaOMR47chpNM0&type=svg)
-After you get your first machine, you can start to automate thing heavily.
+After you get your first machine, you can start to automate things heavily.
 
 # Credits:
 Goes to...
