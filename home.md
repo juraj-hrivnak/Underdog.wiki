@@ -2,8 +2,9 @@
   <a href="Installation">➔ NEXT</a>
 </p>
 
-<p align="center">
-<img src="https://i.imgur.com/qzhnq6P.png">
+<p align="center"><img src="https://raw.githubusercontent.com/juraj-hrivnak/Underdog/main/.github/banner3.png" alt="Logo" width="4000"> <br>
+  <a href="https://discord.gg/NXNXmdBUk5"><img src="https://img.shields.io/discord/796443640381702145?label=discord&style=flat-square" alt="Discord"></a>
+	<a href="https://www.curseforge.com/minecraft/modpacks/underdog"><img src="http://cf.way2muchnoise.eu/399664.svg" alt="CF"></a><br><br>
 </p>
 
 ```less
@@ -13,8 +14,6 @@ man under her, as the underdog in this turbulent world."
 
 # About:
 - The goal of Underdog modpack is to make things more believable. The overhauled terrain generation creates a beautiful, varied background as a canvas to start your builds. \
-**Links:** [Curseforge](https://www.curseforge.com/minecraft/modpacks/underdog),
-[Discord](https://discord.com/invite/NXNXmdBUk5)
 
 # Features:
 ```diff
