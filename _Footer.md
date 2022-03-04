@@ -1,1 +1,1 @@
-© Juraj Hrivnák 2021
+© Juraj Hrivnák 2022
