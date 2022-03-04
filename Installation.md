@@ -77,7 +77,7 @@ Assigning more than 8GB is never recommend, as you may actually get worse perfor
 
 | Recommended RAM (in GB) |
 | :---------------------: |
-|         **6.5**         |
+|         **6.5 / 8**         |
 
 ***
 
