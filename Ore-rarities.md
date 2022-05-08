@@ -31,7 +31,7 @@ The rarity is represented by: `▁▂▃▅▆▇`
 ▃ **220** `Kimberlite` (Diamonds) \
 ▃ **220** `Beryl` (Emeralds / Berylium) \
 ▅ **230** `Sphalerite` (Zinc) \
-▇ **230** `Platinum / Osmium` \
+▇ **230** `Platinum / Osmium`
 ***
 |                   	| `Malachite`<br>`Azurite` 	| `Coal` 	| `Assorted`<br>`Quartz` 	| `Bauxite` 	| `Galena` 	| `Cassiterite` 	|
 |:-----------------:	|:------------------------:	|:------:	|:----------------------:	|:---------:	|:--------:	|:-------------:	|
