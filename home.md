@@ -36,7 +36,7 @@ man under her, as the underdog in this turbulent world."
 
 # About
 
-- The goal of Underdog modpack is to make things more believable. The overhauled terrain generation creates a beautiful, varied background as a canvas to start your builds. \
+- The goal of Underdog modpack is to make things more believable. The overhauled terrain generation creates a beautiful, varied background as a canvas to start your builds.
 
 # Features
 
@@ -142,7 +142,7 @@ man under her, as the underdog in this turbulent world."
 ***
 
 ```diff
-- Seasons + Weather2 + DynamicSuroundings working together
+- Seasons + Weather2 + DynamicSurroundings working together
 ```
 
 Yeah! Just like you hear! It's possible, somehow.
