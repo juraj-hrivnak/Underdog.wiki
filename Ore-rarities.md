@@ -2,9 +2,9 @@
 <p
     align="right">
     <a
-        href="Starting-Seeds">⏎</a>
+        href="Starting-Seeds">🢀</a>
     <a
-        href="Tectonic-Plates">➔ NEXT</a>
+        href="Tectonic-Plates">🢂 NEXT</a>
 </p>
 
 The first thing you might know is that all ores are sorted into two main groups: `common` and `rare`.

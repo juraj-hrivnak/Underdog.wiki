@@ -1,6 +1,6 @@
 <p align="right">
-  <a href="Home">⏎</a>
-  <a href="Starting Seeds">➔ NEXT</a>
+  <a href="Home">🢀</a>
+  <a href="Starting Seeds">🢂 NEXT</a>
 </p>
 
 # Installation

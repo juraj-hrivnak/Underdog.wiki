@@ -1,6 +1,6 @@
 <p align="right">
-  <a href="Installation">⏎</a>
-  <a href="Ore Rarities">➔ NEXT</a>
+  <a href="Installation">🢀</a>
+  <a href="Ore Rarities">🢂 NEXT</a>
 </p>
 
 ```less
