@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="Ore-Rarities">🢀</a>
+  <a href="Ore-Rarities">BACK 🢀</a>
   <a href="Stone-Layers">🢂 NEXT</a>
 </p>
 
