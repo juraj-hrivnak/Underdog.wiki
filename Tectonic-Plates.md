@@ -4,6 +4,7 @@
 </p>
 
 **(1)** `Oceanic Crust`
+
 - Sediments
 - Pillowed Basalt
 - Sheeted dikes
@@ -12,6 +13,7 @@
 - Magma
 
 **(2)** `Continental Crust`
+
 - Granite
 - Peridotite _Kimberlite_ _Topaz_
 - Magma

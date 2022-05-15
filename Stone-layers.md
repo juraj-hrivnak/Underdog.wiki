@@ -5,7 +5,6 @@
 
 In Underdog, there are layers of stone that generate depending on biomes.
 
-
 - Igneous Extrusive: \
   `Andesite`, `Basalt` \
   **(Top)**
@@ -39,6 +38,7 @@ Igneous Intrusive 🔹
 
 _**Ok,**_ you might think. _But where do all the different stones generate, actually?_ \
 Well, let me explain there...
+
 # Ocurrences of stones
 
 - Sedimentary: \

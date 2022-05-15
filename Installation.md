@@ -3,7 +3,7 @@
   <a href="Starting Seeds">➔ NEXT</a>
 </p>
 
-# Setting up Underdog modpack
+# Installation
 
 * [TL;DR](#TLDR)
 * [RAM](#RAM)
@@ -16,7 +16,7 @@
 
 ***
 
-### TL;DR
+## TL;DR
 
 Follow the below steps to use recommended settings.
 
@@ -51,9 +51,7 @@ Follow the below steps to use recommended settings.
 
 All Minecraft modpacks require you to allocate a certain amount of RAM for them to work properly. The amount depends on the modpack.
 
-
-
-##### Setting RAM allocation with the CurseForge App
+### Setting RAM allocation with the CurseForge App
 
 * Open the CurseForge App
 * Click the cog icon in the lower-left corner
@@ -62,7 +60,7 @@ All Minecraft modpacks require you to allocate a certain amount of RAM for them 
 * Use the Allocated Memory slider to assign RAM.
 * Done!
 
-##### Recommended allocation amount
+### Recommended allocation amount
 
 Never allocate more than your PC can spare.
 
@@ -81,25 +79,19 @@ Assigning more than 8GB is never recommend, as you may actually get worse perfor
 
 ***
 
-
-
-### Java
+## Java
 
 CurseForge defaults to using an old version that comes with Minecraft, so you have to set the version yourself.
 
-
-
-##### Downloading latest Java
+### Downloading latest Java
 
 The version you should use is the latest Java 8 64-bit, which you can find here:
 
-https://java.com/en/download/manual.jsp
+<https://java.com/en/download/manual.jsp>
 
 The one you need is `Windows Offline (64-bit)`
 
-
-
-##### Set CurseForge to use most recent Java 8
+### Set CurseForge to use most recent Java 8
 
 * Open the CurseForge App
 * Click the cog icon in the lower-left corner
@@ -109,8 +101,6 @@ The one you need is `Windows Offline (64-bit)`
 * Done!
 
 ***
-
-
 
 ### Java Arguments
 
