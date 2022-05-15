@@ -1,2 +1,2 @@
 
-# © Juraj Hrivnák 2022
+© Juraj Hrivnák 2022
