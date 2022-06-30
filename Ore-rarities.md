@@ -14,7 +14,7 @@ And their rarity heavy depends on these groups.
 `rare` = 210 - 230
 
 - This means that it is a 1/N chance that chunk will spawn an ore vein. \
-The rarity is represented by: `▁▂▃▅▆▇`
+The rarity is also represented by: `▁▂▃▅▆▇`
 
 ***
 
