@@ -42,6 +42,8 @@ The rarity is also represented by: `▁▂▃▅▆▇`
 ▅ **230** `Sphalerite` (Zinc) \
 ▇ **230** `Platinum / Osmium`
 ***
+
+## Occurrences of ores (Not implemented yet)
 |                    | `Malachite`<br>`Azurite`  | `Coal`  | `Assorted`<br>`Quartz`  | `Bauxite`  | `Galena`  | `Cassiterite`  |
 |:-----------------: |:------------------------: |:------: |:----------------------: |:---------: |:--------: |:-------------: |
 | Igneous Extrusive  |                           |         |                         |            |           |                |
