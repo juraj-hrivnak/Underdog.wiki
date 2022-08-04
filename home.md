@@ -36,7 +36,7 @@ man under her, as the underdog in this turbulent world."
 
 # About
 
-- The goal of Underdog modpack is to make things more believable. The overhauled terrain generation creates a beautiful, varied background as a canvas to start your builds.
+- Underdog is the first Minecraft modpack that makes the game realistic in every possible way, from scratch.
 
 # Features
 
@@ -69,7 +69,7 @@ man under her, as the underdog in this turbulent world."
 
 <p
     align="center">
-    All information about the main mechanics are possible to read in-game. In the survival guide book:
+    All information about the main mechanics is possible to read in-game. In the survival guide book:
     <img
         src="https://i.imgur.com/lDliSiQ.png" width="607" height="378"
     >
@@ -84,7 +84,7 @@ man under her, as the underdog in this turbulent world."
 - Handpicked biome generation weights based on real-world percentages. \
 (This also means that no unrealistic biomes will generate. For example `Mooshroom Island`)
 - Stratification based on biomes.
-- Ore generation is totally overhauled.
+- The ore generation is totally overhauled.
 - Tectonic plates.
 - Underground water reservoirs.
 ![](https://i.redd.it/hfppvymhnwt61.png)
