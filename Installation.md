@@ -10,7 +10,6 @@
   * [Recommended amount](#Recommended-allocation-amount)
 * [Java](#Java)
   * [Downloading latest Java](#Downloading-latest-Java)
-  * [Forcing Curseforge App to use most recent Java 8](#set-curseforge-app-to-use-most-recent-java-8)
 * [Recommended Java Arguments](#Java-Arguments)
 
 ***
@@ -59,15 +58,6 @@ The version you should use is the latest Java 8 64-bit, which you can find here:
 
 The one you need is `Windows Offline (64-bit)`
 
-### Set Curseforge App to use the most recent Java 8
-
-* Open the CurseForge App
-* Click the cog icon in the lower-left corner
-* Go to the Minecraft tab
-* Scroll down to the `Java Settings` section.
-* In the Additional Arguments textbox, input `-version:1.8+`
-* Done!
-
 ***
 
 ## Java Arguments
@@ -75,7 +65,6 @@ The one you need is `Windows Offline (64-bit)`
 For optimal performance, we recommend that you use these [Java arguments](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/):
 
 ```diff
--version:1.8+
 -XX:+UseG1GC
 -Dsun.rmi.dgc.server.gcInterval=2147483646
 -XX:+UnlockExperimentalVMOptions
