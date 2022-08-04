@@ -30,6 +30,7 @@ The rarity is also represented by: `▁▂▃▅▆▇`
 ▃ **180** `Autunite` (Uranium) \
 ▅ **190** `Hematite` (Iron) \
 ▅ **190** `Limonite` (Iron) \
+▅ **190** `Pyrite` (Sulfur / Iron) \
 ▇ **200** `Lapis` \
 ▇ **200** `Cinnabar` (Redstone)
 ***
