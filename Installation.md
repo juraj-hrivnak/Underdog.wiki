@@ -5,48 +5,17 @@
 
 # Installation
 
-* [TL;DR](#TLDR)
 * [RAM](#RAM)
-  * [Setting RAM allocation with Twitch](#Setting-RAM-allocation-with-Twitch)
+  * [Setting RAM allocation with Curseforge App](#Setting-RAM-allocation-with-Twitch)
   * [Recommended amount](#Recommended-allocation-amount)
 * [Java](#Java)
   * [Downloading latest Java](#Downloading-latest-Java)
-  * [Forcing Twitch to use most recent Java 8](#set-twitch-to-use-most-recent-java-8)
+  * [Forcing Curseforge App to use most recent Java 8](#set-curseforge-app-to-use-most-recent-java-8)
 * [Recommended Java Arguments](#Java-Arguments)
 
 ***
 
-## TL;DR
-
-Follow the below steps to use recommended settings.
-
-* Open the CurseForge App
-
-* Click the cog icon in the lower-left corner
-
-* Go to the Minecraft tab
-
-* Scroll down to the `Java Settings` section.
-
-* Use the Allocated Memory slider to assign the [recommended amount of RAM for your PC](#recommended-allocation-amount)
-
-* Paste the below arguments into the `Additional Arguments textbox`
-
-```diff
--XX:+UseG1GC
--Dsun.rmi.dgc.server.gcInterval=2147483646
--XX:+UnlockExperimentalVMOptions
--XX:G1NewSizePercent=20
--XX:G1ReservePercent=20
--XX:MaxGCPauseMillis=50
--XX:G1HeapRegionSize=32M
-```
-
-* Done!
-
-***
-
-### RAM
+## RAM
 
 All Minecraft modpacks require you to allocate a certain amount of RAM for them to work properly. The amount depends on the modpack.
 
@@ -70,7 +39,7 @@ Never allocate more than your PC can spare.
 | 12                |               8                |
 | 16                |               8                |
 
-Assigning more than 8GB is never recommend, as you may actually get worse performance. If you're using shaders or a high-resolution resource pack, the maximum is 10GB.
+Assigning more than 8GB is never recommended, as you may get worse performance. If you're using shaders or a high-resolution resource pack, the maximum is 10GB.
 
 | Recommended RAM (in GB) |
 | :---------------------: |
@@ -82,7 +51,7 @@ Assigning more than 8GB is never recommend, as you may actually get worse perfor
 
 CurseForge defaults to using an old version that comes with Minecraft, so you have to set the version yourself.
 
-### Downloading latest Java
+### Downloading the latest Java
 
 The version you should use is the latest Java 8 64-bit, which you can find here:
 
@@ -90,7 +59,7 @@ The version you should use is the latest Java 8 64-bit, which you can find here:
 
 The one you need is `Windows Offline (64-bit)`
 
-### Set CurseForge to use most recent Java 8
+### Set Curseforge App to use the most recent Java 8
 
 * Open the CurseForge App
 * Click the cog icon in the lower-left corner
@@ -101,7 +70,7 @@ The one you need is `Windows Offline (64-bit)`
 
 ***
 
-### Java Arguments
+## Java Arguments
 
 For optimal performance, we recommend that you use these [Java arguments](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/):
 
