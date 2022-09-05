@@ -64,7 +64,7 @@ The one you need is `Windows Offline (64-bit)`
 
 For optimal performance, we recommend that you use these [Java arguments](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/):
 
-```diff
+```
 -XX:+UseG1GC
 -Dsun.rmi.dgc.server.gcInterval=2147483646
 -XX:+UnlockExperimentalVMOptions
