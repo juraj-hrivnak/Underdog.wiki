@@ -3,8 +3,6 @@
   <a href="Starting Seeds">🢂 NEXT</a>
 </p>
 
-# Installation
-
 * [RAM](#RAM)
   * [Setting RAM allocation with Curseforge App](#Setting-RAM-allocation-with-Twitch)
   * [Recommended amount](#Recommended-allocation-amount)
