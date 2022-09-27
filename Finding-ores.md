@@ -8,5 +8,5 @@ Finding ores in Underdog might confuse new players as it differs from vanilla a 
    - Ore is usually located under the ore indicators. So, you can try to dig down.  
    - When you advance a little bit, you can also use a **prospector's pick**. 
 _Right-click_ with it on a block to get information about the ore location.  
-   - After you make your first microchips, you can also make a scanner. With the use of the **scanner** and **ore module**, you can locate easily and quickly by holding _right-click_.
+   - After you make your first microchips, you can also make a scanner. With the use of the **scanner** and **ore module**, you can locate ore easily and quickly by holding _right-click_.
 
