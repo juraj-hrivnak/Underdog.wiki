@@ -3,6 +3,8 @@
   <a href="Stone-Layers">→ NEXT</a>
 </p>
 
+![](https://raw.githubusercontent.com/juraj-hrivnak/Underdog/main/.github/tectonic_plates.png)
+
 **(1)** `Oceanic Crust`
 
 - Sediments
@@ -23,4 +25,3 @@
 **(5)** `Trench` \
 **(6)** `Melting`
 
-![](.github/tectonic_plates.png)
