@@ -39,11 +39,11 @@ Igneous Intrusive 🔹
 _**Ok,**_ you might think. _But where do all the different stones generate, actually?_ \
 Well, let me explain there...
 
-# Ocurrences of stones
+# Occurrences of stones
 
 - Sedimentary: \
   `Dolomite`, `Limestone` \
-  Can be found in: **ocean**, **rivers**, and **mountians**
+  Can be found in: **ocean**, **rivers**, and **mountains**
 
 - Metamorphic: \
   `Quartzite`, `Marble`, `Slate` \
