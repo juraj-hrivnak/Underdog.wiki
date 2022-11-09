@@ -1,6 +1,6 @@
 <p align="right">
-  <a href="Ore-Rarities">BACK 🢀</a>
-  <a href="Stone-Layers">🢂 NEXT</a>
+  <a href="Ore-Rarities">BACK ←</a>
+  <a href="Stone-Layers">→ NEXT</a>
 </p>
 
 **(1)** `Oceanic Crust`

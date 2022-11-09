@@ -1,6 +1,6 @@
 <p align="right">
-  <a href="Home">BACK 🢀</a>
-  <a href="Starting Seeds">🢂 NEXT</a>
+  <a href="Home">BACK ←</a>
+  <a href="Starting Seeds">→ NEXT</a>
 </p>
 
 * [RAM](#RAM)

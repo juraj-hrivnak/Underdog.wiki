@@ -2,7 +2,7 @@
 <p
     align="right">
     <a
-        href="Stone-Layers">BACK 🢀
+        href="Stone-Layers">BACK ←
     </a>
     <a
         href="Biome-Weights">

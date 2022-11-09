@@ -2,7 +2,7 @@
 <p
     align="right">
     <a
-        href="Installation">🢂 NEXT
+        href="Installation">→ NEXT
     </a>
 </p>
 

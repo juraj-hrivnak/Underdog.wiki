@@ -2,9 +2,9 @@
 <p
     align="right">
     <a
-        href="Starting-Seeds">BACK 🢀</a>
+        href="Starting-Seeds">BACK ←</a>
     <a
-        href="Tectonic-Plates">🢂 NEXT</a>
+        href="Tectonic-Plates">→ NEXT</a>
 </p>
 
 Ores are sorted into two main groups: `common` and `rare`, and their rarity heavily depends on these groups.
@@ -45,6 +45,7 @@ The rarity is also represented by: `▁▂▃▅▆▇`
 ***
 
 ## Occurrences of ores (Not implemented yet)
+
 |                    | `Malachite`<br>`Azurite`  | `Coal`  | `Assorted`<br>`Quartz`  | `Bauxite`  | `Galena`  | `Cassiterite`  |
 |:-----------------: |:------------------------: |:------: |:----------------------: |:---------: |:--------: |:-------------: |
 | Igneous Extrusive  |                           |         |                         |            |           |                |
