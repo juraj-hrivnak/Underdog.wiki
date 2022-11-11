@@ -11,7 +11,14 @@
 
 Ore indicators are **small pieces** of ore that indicate the ore **below** it.
 
-![](https://user-images.githubusercontent.com/71150936/102201739-c8e79900-3ec6-11eb-951d-c20d1e68b1da.png)
+<p
+    align="left">
+    <img
+        src="https://user-images.githubusercontent.com/71150936/201427984-a7bdeede-2c7f-463d-8aac-7e186b4796c7.png"
+        width="478,5"
+        lenght="466,5"
+    >
+</p>
 
 # 2. Locate the ore
 
