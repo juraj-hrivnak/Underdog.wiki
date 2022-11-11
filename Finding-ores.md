@@ -1,11 +1,11 @@
 
-# Find ore indicators
+# 1. Find ore indicators
 
 Ore indicators are **small pieces** of ore that indicate the ore **below** it.
 
 ![](https://user-images.githubusercontent.com/71150936/102201739-c8e79900-3ec6-11eb-951d-c20d1e68b1da.png)
 
-# Locate the ore
+# 2. Locate the ore
 
 Ore is usually located under the ore indicators. So, you can try to dig down.
 
