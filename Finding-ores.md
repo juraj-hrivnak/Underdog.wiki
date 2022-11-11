@@ -24,6 +24,21 @@ Ore indicators are **small pieces** of ore that indicate the ore **below** it.
 
 Ore is usually located under the ore indicators. So, you can try to dig down.
 
-When you advance a little bit, you can also use a **prospector's pick**. _Right-click_ with it on a block to get information about the ore location.
+<p
+    align="left">
+    <img
+        src="https://user-images.githubusercontent.com/71150936/201428750-9592e017-18b4-42b1-9a3c-0add02ea009a.png"
+        width="465,5"
+        lenght="465,5"
+    >
+</p>
 
-After you make your first microchips, you can also make a scanner. With the use of the **scanner** and **ore module**, you can locate ore easily and quickly by holding _right-click_.
+***
+
+## Advanced prospecting
+
+#### Prospector's pick
+- You can also use a **prospector's pick**. _Right-click_ with it on a block to get information about the ore location.
+
+#### Scanner
+- With the use of the **scanner** and **ore module**, you can locate ore easily and quickly by holding _right-click_.
