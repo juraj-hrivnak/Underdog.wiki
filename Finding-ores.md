@@ -29,12 +29,12 @@ If there is not, the only thing that you can do is dig down (by hand, using heav
 
 ***
 
-## Prospecting
+# Prospecting
 
-#### Prospector's pick
+### Prospector's pick
 - You can also use a **prospector's pick**. _Right-click_ with it on a block to get information about the ore location.
 
-#### Scanner
+### Scanner
 - With the use of the **scanner** and **ore module**, you can locate ore easily and quickly by holding _right-click_.
 
 <p
