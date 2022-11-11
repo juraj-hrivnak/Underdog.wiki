@@ -1,4 +1,12 @@
 
+<p
+    align="right">
+    <a
+        href="Ore-rarities">BACK ←</a>
+    <a
+        href="Tectonic-Plates">→ NEXT</a>
+</p>
+
 # 1. Find ore indicators
 
 Ore indicators are **small pieces** of ore that indicate the ore **below** it.
