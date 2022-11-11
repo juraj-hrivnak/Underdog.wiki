@@ -22,7 +22,18 @@ Ore indicators are **small pieces** of ore that indicate the ore **below** it.
 
 # 2. Locate the ore
 
-Ore is usually located under the ore indicators. So, you can try to dig down.
+Ore is usually located under the ore indicators.
+
+If there is a cave nearby, you can try to find the vein inside the cave. \
+If there is not, the only thing that you can do is dig down (by hand, using heavy machinery or explosives.)
+
+## Prospecting
+
+#### Prospector's pick
+- You can also use a **prospector's pick**. _Right-click_ with it on a block to get information about the ore location.
+
+#### Scanner
+- With the use of the **scanner** and **ore module**, you can locate ore easily and quickly by holding _right-click_.
 
 <p
     align="left">
@@ -32,13 +43,3 @@ Ore is usually located under the ore indicators. So, you can try to dig down.
         lenght="465,5"
     >
 </p>
-
-***
-
-## Advanced prospecting
-
-#### Prospector's pick
-- You can also use a **prospector's pick**. _Right-click_ with it on a block to get information about the ore location.
-
-#### Scanner
-- With the use of the **scanner** and **ore module**, you can locate ore easily and quickly by holding _right-click_.
