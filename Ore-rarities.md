@@ -4,7 +4,7 @@
     <a
         href="Starting-Seeds">BACK ←</a>
     <a
-        href="Tectonic-Plates">→ NEXT</a>
+        href="Finding-ores">→ NEXT</a>
 </p>
 
 Ores are sorted into two main groups: `common` and `rare`, and their rarity heavily depends on these groups.
