@@ -1,5 +1,5 @@
 <p align="right">
-  <a href="Ore-Rarities">BACK ←</a>
+  <a href="Finding-ores">BACK ←</a>
   <a href="Stone-Layers">→ NEXT</a>
 </p>
 
