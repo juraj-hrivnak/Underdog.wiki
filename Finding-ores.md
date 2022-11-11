@@ -22,7 +22,7 @@ Ore indicators are **small pieces** of ore that indicate the ore **below** it.
 
 # 2. Locate the ore
 
-Ore is usually located under the ore indicators.
+The ore usually locates under the ore indicators.
 
 If there is a cave nearby, you can try to find the vein inside the cave. \
 If there is not, the only thing that you can do is dig down (by hand, using heavy machinery or explosives.)
