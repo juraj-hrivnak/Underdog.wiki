@@ -36,7 +36,10 @@ man under her, as the underdog in this turbulent world."
 
 # About
 
-- Underdog is the first Minecraft modpack that makes the game realistic in every possible way, from scratch.
+The ultimate in-depth realism progression expert pack.
+
+Underdog is the first Minecraft modpack that makes the game realistic in every possible way from scratch.
+It is the true RLCraft, TerraFirmaCraft without TerraFirmaCraft and SevTech without magic.
 
 # Features
 
