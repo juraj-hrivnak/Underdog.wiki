@@ -61,7 +61,7 @@ It is the true RLCraft, TerraFirmaCraft without TerraFirmaCraft and SevTech wi
 
 ◼️ Salt and fresh water generation.
 
-◼️ Custom mods and resource packs are made for the pack.
+◼️ Custom mods and resource packs made for the pack.
 
 ◼️ Huge attention to detail, quality of life and performance.
 
