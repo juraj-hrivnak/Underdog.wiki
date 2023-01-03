@@ -7,7 +7,6 @@
   * [Recommended amount](#Recommended-allocation-amount)
 * [Java](#Java)
   * [Downloading latest Java](#Downloading-the-latest-Java)
-* [Recommended Java Arguments](#Java-Arguments)
 
 ***
 
@@ -51,20 +50,6 @@ CurseForge defaults to using an old version that comes with Minecraft, so you ha
 
 The version you should use is the latest Java 8 64-bit, which you can find here:
 <https://java.com/en/download/manual.jsp>
-
-## Java Arguments
-
-For optimal performance, we recommend that you use these [Java arguments](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/):
-
-```md
--XX:+UseG1GC
--Dsun.rmi.dgc.server.gcInterval=2147483646
--XX:+UnlockExperimentalVMOptions
--XX:G1NewSizePercent=20
--XX:G1ReservePercent=20
--XX:MaxGCPauseMillis=50
--XX:G1HeapRegionSize=32M
-```
 
 To set Java arguments using CurseForge, follow these steps:
 
