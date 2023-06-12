@@ -95,9 +95,9 @@ Somnia Awoken; Nutrition.
 # Special Thanks
 
 - **TerraFirmaCraft** dev team. A lot of inspiration is taken from them.
-- **Foreck** and Rebirth Of The Night modpack.
+- **Foreck** and Rebirth of the Night modpack.
 - **EthosLab** for a lot of QoL ideas from his videos.
 - **Simon Stalenhag** for the inspiration in the atmosphere.
 - **Mekamis** for fixing some incompatibilities in the MAtmos.
-- **anatawa12** for helping me with updating the Forge Gradle.
+- **anatawa12** for helping me update the Forge Gradle.
 - **Rynzier** for the packs' slogan and a good amount of feedback.
