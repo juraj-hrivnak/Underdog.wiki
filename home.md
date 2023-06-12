@@ -49,7 +49,7 @@ It is the true RLCraft, TerraFirmaCraft without TerraFirmaCraft and SevTech wi
 
 - Realism pushed to the edge of possibilities.
 
-- Detailed quest book to guide you through the overhauled progression.
+- Detailed quest book to guide you through the overhauled progression.
 
 - Thousands of recipe changes.
 
