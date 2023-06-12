@@ -47,25 +47,25 @@ It is the true RLCraft, TerraFirmaCraft without TerraFirmaCraft and SevTech wi
 
 # Features
 
-◼️ Realism pushed to the edge of possibilities.
+- Realism pushed to the edge of possibilities.
 
-◼️ Detailed quest book to guide you through the overhauled progression.
+- Detailed quest book to guide you through the overhauled progression.
 
-◼️ Thousands of recipe changes.
+- Thousands of recipe changes.
 
-◼️ Interconnected mod progression.
+- Interconnected mod progression.
 
-◼️ Guidebook to help you learn all the new game mechanics.
+- Guidebook to help you learn all the new game mechanics.
 
-◼️ Majestic world generation based on the real world.
+- Majestic world generation based on the real world.
 
-◼️ Salt and fresh water generation.
+- Salt and fresh water generation.
 
-◼️ Custom mods and resource packs made for the pack.
+- Custom mods and resource packs made for the pack.
 
-◼️ Huge attention to detail, quality of life and performance.
+- Huge attention to detail, quality of life and performance.
 
-◼️ And so much more...
+- And so much more...
 
 # Modlist
 
