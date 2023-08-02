@@ -2,8 +2,6 @@
 
 - [**Installation**](https://github.com/juraj-hrivnak/Underdog/wiki/Installation)
 
-  - [**Starting Seeds**](https://github.com/juraj-hrivnak/Underdog/wiki/Starting-Seeds)
-
 - **World generation**
 
   - [**Ore Rarities**](https://github.com/juraj-hrivnak/Underdog/wiki/Ore-rarities)
